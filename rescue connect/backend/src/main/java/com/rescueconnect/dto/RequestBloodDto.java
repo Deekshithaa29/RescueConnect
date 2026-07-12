@@ -1,5 +1,13 @@
-package com.rescueconnect.dto;
+package com.rescueconnect.backend.dto;
 
-public class RequestBloodDto {
-    
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public class RequestBloodDTO {
+    private String bloodGroup;
+    private double latitude;
+    private double longitude;
+    private String userPhone;   // optional
 }
